@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LocalRepro Chrome Extension</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --emerald: #34d399;
+      --sky: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 36px 20px 64px;
+    }
+    .wrap {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+    }
+    .back { display: inline-block; color: var(--sky); text-decoration: none; font-size: 14px; font-weight: 600; margin-bottom: 18px; }
+    .back:hover { text-decoration: underline; }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    .callout {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 26px;
+      color: #d1fae5;
+      font-size: 14.5px;
+    }
+    h2 { font-size: 18px; color: var(--emerald); margin: 24px 0 10px; }
+    p, li { font-size: 14.5px; color: #cbd5e1; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    code { background: #1e293b; padding: 2px 6px; border-radius: 5px; font-size: 13px; color: #a5f3fc; }
+    a { color: var(--sky); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a href="index.html" class="back">&larr; Back to LocalRepro</a>
+    <h1>Privacy Policy — LocalRepro</h1>
+    <p class="updated">Effective Date: December 19, 2026</p>
+
+    <div class="callout">
+      <strong>Short Version:</strong> LocalRepro is a <strong>100% browser-local</strong> Chrome extension. We do not operate any cloud storage servers, we do not collect analytics or telemetry, and your screenshots, logs, and credentials never leave your device unless you explicitly push a ticket to your own Jira or GitHub workspace.
+    </div>
+
+    <h2>1. Information We Do NOT Collect</h2>
+    <p>LocalRepro does <strong>not</strong> collect, transmit, store on external servers, sell, or share:</p>
+    <ul>
+      <li>Screenshots, annotations, or exported PDF/HTML bug reports</li>
+      <li>Console logs, network requests, URLs, or page content</li>
+      <li>Browsing history, keystrokes, or personally identifiable information (PII)</li>
+      <li>Analytics, crash telemetry, or advertising identifiers</li>
+    </ul>
+
+    <h2>2. Local-Only Processing &amp; Storage</h2>
+    <p>When you trigger a capture (via the toolbar icon or <code>Alt+Shift+B</code>), LocalRepro processes the visible tab screenshot, console errors, failed/slow network metadata, page health audit, and recent interaction steps entirely inside your local Chrome browser memory and <code>chrome.storage.local</code>.</p>
+    <ul>
+      <li><strong>Automatic Redaction:</strong> LocalRepro masks password inputs during step recording and redacts common secret patterns (Bearer tokens, API keys, emails, and payment/ID patterns) locally before display or copy.</li>
+      <li><strong>Local History:</strong> Up to 15 recent captures are stored locally in <code>chrome.storage.local</code> for your convenience. You can delete them at any time using the <strong>Clear All</strong> button in the History drawer or by uninstalling the extension.</li>
+    </ul>
+
+    <h2>3. Chrome Permissions Explained</h2>
+    <ul>
+      <li><code>activeTab</code>: Used strictly when you click the extension icon or press <code>Alt+Shift+B</code> to capture a screenshot and diagnostics of your currently active tab.</li>
+      <li><code>storage</code> &amp; <code>unlimitedStorage</code>: Used solely to save your recent bug captures and optional Jira/GitHub settings locally on your device.</li>
+      <li><code>downloads</code>: Used only when you click to download an annotated PNG, offline HTML evidence bundle, or optional <code>.spec.ts</code> file to your computer.</li>
+      <li><code>optional_host_permissions</code> (<code>https://api.github.com/*</code>, <code>https://*.atlassian.net/*</code>): Not granted at install time. Requested only if you explicitly configure and click <strong>Push GitHub</strong> or <strong>Push Jira</strong>, sending your ticket directly from your browser to your own GitHub or Jira instance.</li>
+    </ul>
+
+    <h2>4. Third-Party Services &amp; Data Sharing</h2>
+    <p>LocalRepro does not send data to any third-party analytics, ad network, or intermediary cloud server. If you voluntarily enter a GitHub Personal Access Token or Jira Cloud API Token in the local Settings modal and click Push, your browser communicates directly with GitHub or Atlassian under your own account permissions. We never see or have access to those tokens.</p>
+
+    <h2>5. Chrome Web Store Limited Use Disclosure</h2>
+    <p>LocalRepro's use of information received from Chrome APIs strictly adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:merusachin1609@gmail.com">merusachin1609@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
